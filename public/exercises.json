@@ -1,0 +1,202 @@
+[
+    {
+        "name": "Push Up",
+        "category": "Strength",
+        "muscleGroup": ["Chest", "Triceps", "Shoulders"],
+        "equipment": "Bodyweight",
+        "difficulty": "Beginner",
+        "instructions": "Keep your body straight, lower yourself until your chest nearly touches the floor, then push back up.",
+        "imageUrl": "https://www.shutterstock.com/image-illustration/pushup-on-floor-chest-exercise-260nw-2327165209.jpg",
+        "videoUrl": "https://www.youtube.com/watch?v=_l3ySVKYVJ8"
+    },
+    {
+        "name": "Squat",
+        "category": "Strength",
+        "muscleGroup": ["Legs", "Glutes"],
+        "equipment": "Bodyweight",
+        "difficulty": "Beginner",
+        "instructions": "Stand with feet shoulder-width apart, squat down keeping your back straight, then return to standing.",
+        "imageUrl": "https://www.shutterstock.com/image-illustration/bodyweight-squat-thighs-exercise-male-260nw-2329917681.jpg",
+        "videoUrl": "https://www.youtube.com/watch?v=aclHkVaku9U"
+    },
+    {
+        "name": "Plank",
+        "category": "Core",
+        "muscleGroup": ["Abs", "Back", "Shoulders"],
+        "equipment": "Bodyweight",
+        "difficulty": "Beginner",
+        "instructions": "Hold your body in a straight line with your elbows under your shoulders and core tight.",
+        "imageUrl": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.menshealth.com%2Ffitness%2Fa25628831%2Fplank-exercise%2F&psig=AOvVaw1ZqiMTAGY4LDTdpBZeiDiH&ust=1749442040471000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCLCW1c354I0DFQAAAAAdAAAAABAE",
+        "videoUrl": "https://www.youtube.com/watch?v=BQu26ABuVS0"
+    },
+    {
+        "name": "Lunges",
+        "category": "Strength",
+        "muscleGroup": ["Legs", "Glutes"],
+        "equipment": "Bodyweight",
+        "difficulty": "Beginner",
+        "instructions": "Step forward with one leg and lower your body until both knees are bent at 90 degrees, then push back up.",
+        "imageUrl": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.vecteezy.com%2Ffree-vector%2Flunge-exercise&psig=AOvVaw2GgKUt3KHe_x9r8xz0n3yD&ust=1749442259297000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCMjDsrT64I0DFQAAAAAdAAAAABAE",
+        "videoUrl": "https://www.youtube.com/watch?v=QOVaHwm-Q6U"
+    },
+    {
+        "name": "Burpees",
+        "category": "Cardio",
+        "muscleGroup": ["Full Body"],
+        "equipment": "Bodyweight",
+        "difficulty": "Intermediate",
+        "instructions": "Drop into a squat, kick your feet back into a plank, return to squat, then jump up.",
+        "imageUrl": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fwhatsupmag.com%2Fhealth-and-beauty%2Ffitness%2Ffitness-tips-burpees%2F&psig=AOvVaw1ZSyalhEazN3id6ZcGPJWf&ust=1749442312736000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCNDuodX64I0DFQAAAAAdAAAAABAE",
+        "videoUrl": "https://www.youtube.com/watch?v=TU8QYVW0gDU"
+    },
+    {
+        "name": "Mountain Climbers",
+        "category": "Cardio",
+        "muscleGroup": ["Core", "Legs", "Shoulders"],
+        "equipment": "Bodyweight",
+        "difficulty": "Beginner",
+        "instructions": "Start in a plank and run your knees toward your chest alternately.",
+        "imageUrl": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.istockphoto.com%2Fphotos%2Fmountain-climber-exercise&psig=AOvVaw1p4OTvrE_KMuiIUfyNiD3_&ust=1749442414008000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCJC1y_764I0DFQAAAAAdAAAAABAE",
+        "videoUrl": "https://www.youtube.com/watch?v=nmwgirgXLYM"
+    },
+    {
+        "name": "Jumping Jacks",
+        "category": "Cardio",
+        "muscleGroup": ["Full Body"],
+        "equipment": "Bodyweight",
+        "difficulty": "Beginner",
+        "instructions": "Jump feet out and raise arms overhead, then return to start.",
+        "imageUrl": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.istockphoto.com%2Fphotos%2Fjumping-jacks&psig=AOvVaw2qCb9xyTxNeuTck0zGQkV0&ust=1749442494324000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCIj0tKT74I0DFQAAAAAdAAAAABAE",
+        "videoUrl": "https://www.youtube.com/watch?v=c4DAnQ6DtF8"
+    },
+    {
+        "name": "Deadlift",
+        "category": "Strength",
+        "muscleGroup": ["Back", "Legs", "Glutes"],
+        "equipment": "Barbell",
+        "difficulty": "Intermediate",
+        "instructions": "Lift the bar from the ground by standing up while keeping your back straight and core tight.",
+        "imageUrl": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fweighttraining.guide%2Fexercises%2Fbarbell-deadlift%2F&psig=AOvVaw3qTtOriGJarT5JCrPR6ux2&ust=1749442558644000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCIjJj8P74I0DFQAAAAAdAAAAABAE",
+        "videoUrl": "https://www.youtube.com/watch?v=ytGaGIn3SjE"
+    },
+    {
+        "name": "Bench Press",
+        "category": "Strength",
+        "muscleGroup": ["Chest", "Triceps", "Shoulders"],
+        "equipment": "Barbell",
+        "difficulty": "Intermediate",
+        "instructions": "Lie on a bench and press the barbell upward until arms are extended.",
+        "imageUrl": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.shutterstock.com%2Fsearch%2Fbarbell-bench-press&psig=AOvVaw3rUuU8LgVkPl9hGGOXhaKo&ust=1749442690927000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCMi56YH84I0DFQAAAAAdAAAAABAE",
+        "videoUrl": "https://www.youtube.com/watch?v=gRVjAtPip0Y"
+    },
+    {
+        "name": "Pull Up",
+        "category": "Strength",
+        "muscleGroup": ["Back", "Biceps"],
+        "equipment": "Pull-Up Bar",
+        "difficulty": "Advanced",
+        "instructions": "Hang from a bar and pull yourself up until your chin clears the bar.",
+        "imageUrl": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fweighttraining.guide%2Fexercises%2Fpull-up%2F&psig=AOvVaw1RuuNU4moTXPRmZrWCSbvA&ust=1749442731854000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCOD4v5X84I0DFQAAAAAdAAAAABAI",
+        "videoUrl": "https://www.youtube.com/watch?v=eGo4IYlbE5g"
+    },
+    {
+        "name": "Bicep Curl",
+        "category": "Strength",
+        "muscleGroup": ["Biceps"],
+        "equipment": "Dumbbell",
+        "difficulty": "Beginner",
+        "instructions": "Curl the dumbbells toward your shoulders, keeping elbows close to your body.",
+        "imageUrl": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.shutterstock.com%2Fsearch%2Fbicep-curl&psig=AOvVaw3VHfqXrmq__T05JXUBg_fG&ust=1749442765481000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCOCbrqX84I0DFQAAAAAdAAAAABAE",
+        "videoUrl": "https://www.youtube.com/watch?v=ykJmrZ5v0Oo"
+    },
+    {
+        "name": "Tricep Dips",
+        "category": "Strength",
+        "muscleGroup": ["Triceps"],
+        "equipment": "Bench",
+        "difficulty": "Beginner",
+        "instructions": "Lower your body off the edge of a bench by bending your elbows, then push back up.",
+        "imageUrl": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.shutterstock.com%2Fsearch%2Fbench-dips&psig=AOvVaw2XNcQCbc418ZEbEFqIcwkg&ust=1749442796915000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCLDHyLX84I0DFQAAAAAdAAAAABAE",
+        "videoUrl": "https://www.youtube.com/watch?v=0326dy_-CzM"
+    },
+    {
+        "name": "Shoulder Press",
+        "category": "Strength",
+        "muscleGroup": ["Shoulders", "Triceps"],
+        "equipment": "Dumbbell",
+        "difficulty": "Intermediate",
+        "instructions": "Press dumbbells upward from shoulder height until arms are extended overhead.",
+        "imageUrl": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.shutterstock.com%2Fsearch%2Fshoulder-press&psig=AOvVaw1xykR2XkQ4g5yQ8V9bgr4T&ust=1749442844543000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCJCKkMv84I0DFQAAAAAdAAAAABAE",
+        "videoUrl": "https://www.youtube.com/watch?v=B-aVuyhvLHU"
+    },
+    {
+        "name": "Crunches",
+        "category": "Core",
+        "muscleGroup": ["Abs"],
+        "equipment": "Bodyweight",
+        "difficulty": "Beginner",
+        "instructions": "Lie on your back and lift your shoulders off the floor using your abdominal muscles.",
+        "imageUrl": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.shutterstock.com%2Fimage-vector%2Fman-doing-crunches-abdominals-exercise-flat-1842272014&psig=AOvVaw3z7s5zMMINOgtC3KGlnMqh&ust=1749442872573000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCIDj2Nj84I0DFQAAAAAdAAAAABAE",
+        "videoUrl": "https://www.youtube.com/watch?v=Xyd_fa5zoEU"
+    },
+    {
+        "name": "Russian Twists",
+        "category": "Core",
+        "muscleGroup": ["Abs", "Obliques"],
+        "equipment": "Bodyweight or Medicine Ball",
+        "difficulty": "Intermediate",
+        "instructions": "Sit on the floor, twist your torso from side to side, touching the floor beside you.",
+        "imageUrl": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.inspireusafoundation.org%2Fkettlebell-russian-twist%2F&psig=AOvVaw1NLKYhcRxaAorrKO06FvAQ&ust=1749442908460000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCJivh-r84I0DFQAAAAAdAAAAABAE",
+        "videoUrl": "https://www.youtube.com/watch?v=wkD8rjkodUI"
+    },
+    {
+        "name": "Leg Raises",
+        "category": "Core",
+        "muscleGroup": ["Lower Abs"],
+        "equipment": "Bodyweight",
+        "difficulty": "Beginner",
+        "instructions": "Lie down and lift your legs while keeping them straight and together.",
+        "imageUrl": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fliftmanual.com%2Ftwisted-leg-raise%2F&psig=AOvVaw2tvrjsRtICMyPIu6Ehqn5k&ust=1749442946181000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCPibzfv84I0DFQAAAAAdAAAAABAE",
+        "videoUrl": "https://www.youtube.com/watch?v=JB2oyawG9KI"
+    },
+    {
+        "name": "High Knees",
+        "category": "Cardio",
+        "muscleGroup": ["Legs", "Core"],
+        "equipment": "Bodyweight",
+        "difficulty": "Beginner",
+        "instructions": "Run in place while lifting your knees as high as possible.",
+        "imageUrl": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.shutterstock.com%2Fimage-photo%2Fhigh-knees-twists-young-man-doing-567668764&psig=AOvVaw3Q7bDXfRVRil8Ko6Jr7MG3&ust=1749442970518000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCLjxy4f94I0DFQAAAAAdAAAAABAE",
+        "videoUrl": "https://www.youtube.com/watch?v=OAJ_J3EZkdY"
+    },
+    {
+        "name": "Glute Bridge",
+        "category": "Strength",
+        "muscleGroup": ["Glutes", "Lower Back"],
+        "equipment": "Bodyweight",
+        "difficulty": "Beginner",
+        "instructions": "Lie on your back, lift hips off the ground by squeezing your glutes.",
+        "imageUrl": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.menshealth.com%2Fuk%2Ffitness%2Fa753463%2Fglute-bridge%2F&psig=AOvVaw0Wv--muQ1OoydErzdr4e5B&ust=1749442994952000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCNDZ2ZL94I0DFQAAAAAdAAAAABAE",
+        "videoUrl": "https://www.youtube.com/watch?v=m2Zx-57cSok"
+    },
+    {
+        "name": "Jump Squats",
+        "category": "Plyometric",
+        "muscleGroup": ["Legs", "Glutes"],
+        "equipment": "Bodyweight",
+        "difficulty": "Intermediate",
+        "instructions": "Perform a squat and jump explosively, landing softly and returning to squat.",
+        "imageUrl": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fliftmanual.com%2Fdouble-jump-squat%2F&psig=AOvVaw3x5Dh2o4PJYSMsYfcBFB4O&ust=1749443043291000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCPiv46n94I0DFQAAAAAdAAAAABAE",
+        "videoUrl": "https://www.youtube.com/watch?v=U4s4mEQ5VqU"
+    },
+    {
+        "name": "Side Plank",
+        "category": "Core",
+        "muscleGroup": ["Obliques", "Core", "Shoulders"],
+        "equipment": "Bodyweight",
+        "difficulty": "Intermediate",
+        "instructions": "Lie on one side and lift your body up on one elbow, keeping your body in a straight line.",
+        "imageUrl": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.bodi.com%2Fblog%2Fside-plank-hip-lifts&psig=AOvVaw3WiTu-n4WlwjDC5zTvShd7&ust=1749443064307000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCPjuqrX94I0DFQAAAAAdAAAAABAE",
+        "videoUrl": "https://www.youtube.com/watch?v=K2VljzCC16g"
+    }
+]
